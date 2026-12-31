@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FrySushi's Book Wrap 2026</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://covers.openlibrary.org">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Cormorant+Garamond:wght@700&family=DM+Serif+Display&family=Libre+Franklin:wght@400;600;800&family=Playfair+Display:ital,wght@1,700&family=Space+Grotesk:wght@700&family=Syne:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>The Sushi Get Fried’s<br>Reading Wrap Up</h1>
+    <p><b>2026</b><span id="stats"></span></p>
+  </header>
+  <div id="shelf"></div>
+</main>
+<dialog id="modal" aria-labelledby="mTitle">
+  <button id="close" aria-label="Close">×</button>
+  <div class="stage">
+    <div id="card"><span id="ph"></span><img id="cover" alt=""></div>
+  </div>
+  <div class="info">
+    <h2 id="mTitle"></h2>
+    <p id="mAuthor"></p>
+    <dl>
+      <dt>Rating</dt><dd id="mRating"></dd>
+      <dt>Pages</dt><dd id="mPages"></dd>
+      <dt>Finished</dt><dd id="mDate"></dd>
+    </dl>
+    <p id="mNote"></p>
+  </div>
+</dialog>
+<script src="script.js"></script>
+<script src="shelf.js"></script>
+<script src="reading.js"></script>
+</body>
+</html>
