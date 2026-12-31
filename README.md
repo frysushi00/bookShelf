@@ -4,8 +4,8 @@ A one-page bookshelf of the books I read in 2026, plus the ones I’m still read
  
 ![The bookshelf, with finished books and books in progress](snapshot.png)
 
-[🔗 Come visit the site and see my yearly reading wraps!]("https://frysushireadingwraps.netlify.app")
- 
+<p>🔗 <a href="https://frysushireadingwraps.netlify.app">Come visit the site and see my yearly reading wraps!</a></p>
+
 ## Features
  
 - Gallery-style shelf with colored spines and mixed fonts
