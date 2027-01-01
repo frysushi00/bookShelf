@@ -1,9 +1,11 @@
-# FrySushi’s Reading Wrap Up 2026
+# 📖 FrySushi’s Reading Wrap Up 2026
  
 A one-page bookshelf of the books I read in 2026, plus the ones I’m still reading. Click a spine to see its cover, rating, page count, finish date and my note.
  
 ![The bookshelf, with finished books and books in progress](snapshot.png)
- 
+
+<p>🔗 <a href="https://frysushireadingwraps.netlify.app">Come visit the site and see my yearly reading wraps!</a></p>
+
 ## Features
  
 - Gallery-style shelf with colored spines and mixed fonts
